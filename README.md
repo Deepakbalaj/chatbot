@@ -1,43 +1,57 @@
-LensAssist Chatbot Widget
-LensAssist is a lightweight, fully client-side chatbot widget built using HTML, CSS, and Vanilla JavaScript.
-It provides natural interactions, fun conversational responses, quick-reply options, typing animations, and even remembers the user’s name through local storage.
+🎯 LensAssist Chatbot Widget
+This project is a fully interactive, lightweight chatbot widget built with HTML, CSS, and Vanilla JavaScript.
+The chatbot offers natural conversation, smart responses, typing animations, and remembers user details — making it ideal for websites, portfolio projects, or demo applications.
 
-Designed for personal websites, e-commerce platforms, portfolios, and demo applications.
+🚀 Features
+🎭 Natural & conversational chat flow
 
-⭐ Features
-Natural & engaging chat experience
+🤖 Smart keyword-based intent responses
 
-Keyword-based intent detection for smart responses
+⚡ Typing animation for a human-like feel
 
-Typing indicator for a human-like conversational feel
+📌 Quick-reply buttons (Hi, Joke, Recommend a camera, Surprise me, etc.)
 
-Quick-reply buttons to enhance user interaction
+🧠 Local memory support (remembers user’s name)
 
-Local memory support (remembers user’s name via localStorage)
+🎨 Customizable UI styling & behavior
 
-Customizable UI & behaviour
+🔌 Drop-in widget — integrate into any HTML page
 
-No external libraries required — fully lightweight
+📦 Pure JavaScript — no frameworks or libraries required
 
-Easy to embed in any website
+📹 Demo Preview
+👉 Add your demo video or GitHub Pages link here
+For example:
+
+Live Demo: https://your-demo-link
+Video Preview: (GIF or MP4 here)
+
+🛠️ Tech Stack
+🔹 Core Implementation
+HTML5
+
+CSS3
+
+JavaScript (ES6)
+
+🔹 Optional Enhancements
+TailwindCSS (for styled components)
+
+LocalStorage (name memory)
+
+Custom animations (CSS or JS)
 
 📂 Project Structure
-pgsql
-Copy code
-📦 chatbot
- ┣ 📜 index.html
- ┣ 📜 style.css
- ┣ 📜 chatbot.js
- ┗ 📜 README.md
-(Your repository structure may differ slightly; adjust as needed.)
-
 bash
 Copy code
-open index.html
-Or double-click index.html.
-
-🧩 HTML Integration
-Add the widget structure inside your webpage:
+lensassist-chatbot/
+│── assets/              # Images, icons, optional assets
+│── style.css            # Chatbot styling
+│── chatbot.js           # Main chatbot logic
+│── index.html           # Integration demo
+│── README.md            # Project documentation
+🧩 HTML Setup
+Add the chatbot widget structure to your webpage:
 
 html
 Copy code
@@ -56,37 +70,35 @@ Copy code
     <button id="chatbot-send">Send</button>
   </div>
 </div>
-⚙️ JavaScript Setup
-Include your chatbot script:
-
+⚙️ JavaScript Integration
 html
 Copy code
 <script src="chatbot.js"></script>
 🎯 Core Functionalities
-🔹 Conversational Engine
-Detects greetings, questions, jokes, hobbies, moods, camera queries, and more
+🗣️ Conversational Engine
+Smart keyword detection handles:
 
-Generates dynamic, randomized responses for a realistic chat experience
+Greetings
 
-🔹 Memory Handling
-If the user says:
+Camera recommendations
+
+Pricing questions
+
+Delivery & warranty queries
+
+Jokes, riddles, and fun conversations
+
+Small talk (food, movies, music, hobbies, etc.)
+
+🧠 Local Memory
+Stores the user's name when they say:
 
 “My name is …”
 
 “I am …”
 
-The chatbot stores the name using the browser’s localStorage.
+💬 Quick Reply Buttons
+Improves UX with suggestions below the chat area.
 
-🔹 Quick Reply Buttons
-Provides preset suggestions such as:
-
-Hi
-
-Tell me a joke
-
-Recommend a camera
-
-Surprise me
-
-🔹 Typing Indicator
-Displays a lightweight animation to simulate a real c
+⏳ Typing Indicator
+Simulates a natural typing delay before responses.
