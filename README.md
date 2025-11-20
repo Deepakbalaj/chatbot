@@ -31,15 +31,6 @@ Copy code
  ┗ 📜 README.md
 (Your repository structure may differ slightly; adjust as needed.)
 
-🚀 Getting Started
-1. Clone the Repository
-bash
-Copy code
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
-2. Run the Project
-Simply open the HTML file in your browser:
-
 bash
 Copy code
 open index.html
