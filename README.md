@@ -34,11 +34,6 @@ Copy code
 🚀 Getting Started
 Clone the repository:
 
-bash
-Copy code
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
-Open the project:
 
 bash
 Copy code
